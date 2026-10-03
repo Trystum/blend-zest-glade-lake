@@ -1,0 +1,6 @@
+attachments
+screenshots
+artifacts
+.grok/*.png
+.grok/*.jpg
+.grok/*.html

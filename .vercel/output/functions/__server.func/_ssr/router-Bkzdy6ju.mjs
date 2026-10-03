@@ -2,8 +2,8 @@ import { i as __toESM, n as __exportAll } from "../_runtime.mjs";
 import { J as require_jsx_runtime, _ as lazyRouteComponent, b as Link, d as Scripts, f as HeadContent, g as Outlet, h as createRouter, p as useRouterState, q as require_react, v as createFileRoute, x as useRouter, y as createRootRoute } from "../_libs/@tanstack/react-router+[...].mjs";
 import { n as TriangleAlert, r as Menu, t as X } from "../_libs/lucide-react.mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-CwDYMDm9.js
-var router_CwDYMDm9_exports = /* @__PURE__ */ __exportAll({ getRouter: () => getRouter });
+//#region node_modules/.nitro/vite/services/ssr/assets/router-Bkzdy6ju.js
+var router_Bkzdy6ju_exports = /* @__PURE__ */ __exportAll({ getRouter: () => getRouter });
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var FALLBACK_MESSAGE = "An unexpected error occurred. Try reloading the page.";
@@ -315,6 +315,94 @@ var pages = [
 		label: "About"
 	}
 ];
+var social = [
+	{
+		label: "Facebook",
+		href: "https://www.facebook.com/",
+		icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", {
+			viewBox: "0 0 24 24",
+			"aria-hidden": "true",
+			className: "h-5 w-5",
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
+				fill: "currentColor",
+				d: "M14.2 8.4V6.9c0-.7.4-1 1.1-1H17V3.4h-2.2C12.2 3.4 11 4.8 11 7v1.4H9v2.6h2V20.5h3.2v-9.5h2.2l.3-2.6h-2.5z"
+			})
+		})
+	},
+	{
+		label: "Instagram",
+		href: "https://www.instagram.com/",
+		icon: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
+			viewBox: "0 0 24 24",
+			"aria-hidden": "true",
+			className: "h-5 w-5",
+			fill: "none",
+			children: [
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
+					x: "3.5",
+					y: "3.5",
+					width: "17",
+					height: "17",
+					rx: "5",
+					stroke: "currentColor",
+					strokeWidth: "1.7"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
+					cx: "12",
+					cy: "12",
+					r: "3.8",
+					stroke: "currentColor",
+					strokeWidth: "1.7"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
+					cx: "17.2",
+					cy: "6.8",
+					r: "1",
+					fill: "currentColor"
+				})
+			]
+		})
+	},
+	{
+		label: "TikTok",
+		href: "https://www.tiktok.com/",
+		icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", {
+			viewBox: "0 0 24 24",
+			"aria-hidden": "true",
+			className: "h-5 w-5",
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
+				fill: "currentColor",
+				d: "M14.2 3.2c.4 2.4 1.8 4.1 4.1 4.5v2.6c-1.4 0-2.7-.4-4-1.2v6.4c0 3.3-2.6 5.7-5.8 5.7S2.7 18.8 2.7 15.5c0-3.2 2.5-5.6 5.6-5.7v2.7c-1.6.1-2.9 1.4-2.9 3 0 1.7 1.4 3 3.1 3s3.1-1.3 3.1-3V3.2h2.6z"
+			})
+		})
+	},
+	{
+		label: "YouTube",
+		href: "https://www.youtube.com/",
+		icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", {
+			viewBox: "0 0 24 24",
+			"aria-hidden": "true",
+			className: "h-5 w-5",
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
+				fill: "currentColor",
+				d: "M21.6 7.2a2.8 2.8 0 0 0-2-2C17.8 4.8 12 4.8 12 4.8s-5.8 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.8.4 7.6.4 7.6.4s5.8 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.2V8.8L15.5 12l-5.3 3.2z"
+			})
+		})
+	},
+	{
+		label: "X",
+		href: "https://x.com/",
+		icon: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", {
+			viewBox: "0 0 24 24",
+			"aria-hidden": "true",
+			className: "h-5 w-5",
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
+				fill: "currentColor",
+				d: "M14.6 3.2h2.5l-5.5 6.3L18.4 20.8h-4.6l-3.6-5.3-4.1 5.3H3.6l5.9-6.7L3.4 3.2h4.7l3.2 4.8 3.3-4.8zm-.9 15.8h1.4L8.2 4.8H6.7l7 14.2z"
+			})
+		})
+	}
+];
 function SiteFooter() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("footer", {
 		className: "border-t border-line bg-paper",
@@ -323,14 +411,28 @@ function SiteFooter() {
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "md:col-span-6",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
-						src: "/media/logo-wide.png?v=2",
-						alt: "Global Wildlife Discovery Museum",
-						className: "h-auto w-full max-w-md"
-					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-						className: "mt-5 max-w-sm text-sm leading-relaxed text-muted",
-						children: "A project of the Robert S. Howard Foundation. Architecture by Prest Vuksic Greenwood, Palm Desert."
-					})]
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+							src: "/media/logo-wide.png?v=2",
+							alt: "Global Wildlife Discovery Museum",
+							className: "h-auto w-full max-w-md"
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "mt-5 max-w-sm text-sm leading-relaxed text-muted",
+							children: "A project of the Robert S. Howard Foundation. Architecture by Prest Vuksic Greenwood, Palm Desert."
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+							className: "mt-6 flex gap-2",
+							children: social.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+								href: item.href,
+								target: "_blank",
+								rel: "noreferrer",
+								"aria-label": item.label,
+								className: "inline-flex h-11 w-11 items-center justify-center border border-line text-ink hover:border-forest hover:text-forest",
+								children: item.icon
+							}) }, item.label))
+						})
+					]
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "md:col-span-3 md:pt-2",
@@ -479,7 +581,7 @@ function SiteHeader() {
 		}) : null]
 	});
 }
-var styles_default = "/assets/styles-C68lq8ep.css";
+var styles_default = "/assets/styles-87VVuDOl.css";
 var APP_NAME = "Global Wildlife Discovery Museum";
 var Route$4 = createRootRoute({
 	head: () => ({
@@ -602,4 +704,4 @@ function getRouter() {
 	});
 }
 //#endregion
-export { getRouter, router_CwDYMDm9_exports as t };
+export { getRouter, router_Bkzdy6ju_exports as t };
