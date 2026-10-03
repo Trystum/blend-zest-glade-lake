@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Global Wildlife Discovery Museum",
+      "hasCanvas": false,
+      "bodyTextLen": 1916,
+      "bodyTextHash": "b479405a2f4e5556baa39780da47cda5e7ce72655418c967ee1dedc61a38e563",
+      "bodyTextPrefix": "Skip to content Exhibits Visit About Plan a visit The museum pla",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hero-video.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Global Wildlife Discovery Museum",
+      "hasCanvas": false,
+      "bodyTextLen": 1892,
+      "bodyTextHash": "c5da0156a9ee0eec58ff9aa58c8f45786b1096bb3d9515e31da46f53f452c944",
+      "bodyTextPrefix": "Skip to content Open menu The museum plaza, the fountain, and th",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hero-video-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/hero-video.json"
+}

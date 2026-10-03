@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Global Wildlife Discovery Museum",
+      "hasCanvas": false,
+      "bodyTextLen": 1831,
+      "bodyTextHash": "17246aa5201f45d700c7a388f65967268130db5462a1537ef817c5c73da95c20",
+      "bodyTextPrefix": "Skip to content Exhibits Visit About Plan a visit RANCHO MIRAGE,",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Global Wildlife Discovery Museum",
+      "hasCanvas": false,
+      "bodyTextLen": 1807,
+      "bodyTextHash": "5950901d1e822f468b15a3b15b19b191595d07c03ce41f2bd4284f8199957385",
+      "bodyTextPrefix": "Skip to content Open menu RANCHO MIRAGE, CALIFORNIA A museum for",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

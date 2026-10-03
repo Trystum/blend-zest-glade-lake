@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8081/visit",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Visit — Global Wildlife Discovery Museum",
+      "hasCanvas": false,
+      "bodyTextLen": 1313,
+      "bodyTextHash": "e49f5eed038ee1dd156a457b469d6b55656456d41ea23e202f925a9e62a814d5",
+      "bodyTextPrefix": "Skip to content Exhibits Visit About Plan a visit VISIT The corn",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/visit-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Visit — Global Wildlife Discovery Museum",
+      "hasCanvas": false,
+      "bodyTextLen": 1492,
+      "bodyTextHash": "9736732fb47e1bbf62b3bc19292da6c01e20dba4a10643eb40ced8345d7fef26",
+      "bodyTextPrefix": "Skip to content Open menu VISIT The corner is real. The hours ar",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/visit-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/visit-built.json"
+}
